@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "caQczLv2mG1feZGL+Xq25dVyBKJl9eGJgs+9Xn/4pkk=",
+  "Source": "Quantum.API",
+  "BasePath": "_content/Quantum.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
