@@ -4,3 +4,8 @@ services/Quantum.api.strings.v9.bin
 services/Quantum/**/*.vsdx
 services/**/DocumentLayout.backup.json
 services/**/DocumentLayout.json
+
+*.vsidx
+*.suo
+applicationhost.config
+Documentlayout.json
