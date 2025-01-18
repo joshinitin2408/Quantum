@@ -1,0 +1,6 @@
+services/Quantum.api.metadata.v9.bin
+services/Quantum.api.projects.v9.bin
+services/Quantum.api.strings.v9.bin
+services/Quantum/**/*.vsdx
+services/**/DocumentLayout.backup.json
+services/**/DocumentLayout.json
