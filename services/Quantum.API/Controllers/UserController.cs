@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Quantum.API.Models.Request;
 using Quantum.API.Service;
@@ -21,7 +22,20 @@ namespace Quantum.API.Controllers
             var users = await _userService.GetAllUsers();
             return Ok(users);
         }
-
+        [HttpGet("GetAllUser")]
+        public async Task<IActionResult> GetAllUser()
+        {
+            //List<UserResponse> response = new List<UserResponse>();
+            try
+            {
+                var data = await _userService.GetAllUsers();
+                return Ok(data);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new { error = ex.Message });
+            }
+        }
         [HttpGet("GetUserById/{id}")]
         public async Task<ActionResult<UserResponse>> GetUserById(int id)
         {

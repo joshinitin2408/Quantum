@@ -23,6 +23,7 @@ public partial class QuantumContext : Microsoft.EntityFrameworkCore.DbContext
 
     //model to interact with db
     public virtual DbSet<ActivityResponce> ActivityResponce { get; set; }
+    public virtual DbSet<UserActivityResponce> UserActivityResponce { get; set; }
 
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
@@ -83,6 +84,7 @@ public partial class QuantumContext : Microsoft.EntityFrameworkCore.DbContext
         //model to interact with db
 
         modelBuilder.Entity<ActivityResponce>().HasNoKey();
+        modelBuilder.Entity<UserActivityResponce>().HasNoKey();
 
         OnModelCreatingPartial(modelBuilder);
     }
