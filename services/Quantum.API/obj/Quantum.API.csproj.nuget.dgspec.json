@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Quantum\\services\\Quantum.API\\Quantum.API.csproj": {}
+    "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\Quantum.API.csproj": {}
   },
   "projects": {
-    "C:\\Quantum\\services\\Quantum.API\\Quantum.API.csproj": {
+    "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\Quantum.API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Quantum\\services\\Quantum.API\\Quantum.API.csproj",
+        "projectUniqueName": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\Quantum.API.csproj",
         "projectName": "Quantum.API",
-        "projectPath": "C:\\Quantum\\services\\Quantum.API\\Quantum.API.csproj",
+        "projectPath": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\Quantum.API.csproj",
         "packagesPath": "C:\\Users\\NJ\\.nuget\\packages\\",
-        "outputPath": "C:\\Quantum\\services\\Quantum.API\\obj\\",
+        "outputPath": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -53,6 +53,18 @@
             "AutoMapper": {
               "target": "Package",
               "version": "[13.0.1, )"
+            },
+            "ClosedXML": {
+              "target": "Package",
+              "version": "[0.104.2, )"
+            },
+            "EPPlus": {
+              "target": "Package",
+              "version": "[7.5.3, )"
+            },
+            "IronPdf": {
+              "target": "Package",
+              "version": "[2025.1.1, )"
             },
             "Microsoft.AspNetCore.Authentication.JwtBearer": {
               "target": "Package",

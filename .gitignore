@@ -4,6 +4,9 @@ services/Quantum.api.strings.v9.bin
 services/Quantum/**/*.vsdx
 services/**/DocumentLayout.backup.json
 services/**/DocumentLayout.json
+services/Quantum.API/bin/Debug/net8.0/runtimes/win-x64/native/libcef.dll
+services/Quantum.API/bin/Debug/net8.0/runtimes/win-x86/native/libcef.dll
+
 
 *.vsidx
 *.suo
