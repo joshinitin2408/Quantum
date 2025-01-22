@@ -33,6 +33,9 @@ builder.Services.AddScoped<IUserActivityRepository, UserActivityRepository>();
 builder.Services.AddScoped<ISubscriptionService, SubscriptionService>();
 builder.Services.AddScoped<ISubscriptionRepository, SubscriptionRepository>();
 
+builder.Services.AddSingleton<EmailService>();
+
+
 // Add authentication services
 builder.Services.AddAuthentication(options =>
 {

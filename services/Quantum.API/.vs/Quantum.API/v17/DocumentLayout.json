@@ -3,16 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|c:\\users\\nj\\desktop\\quantum\\quantum\\services\\quantum.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|c:\\users\\nj\\desktop\\quantum\\quantum\\services\\quantum.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|c:\\users\\nj\\desktop\\quantum\\quantum\\services\\quantum.api\\controllers\\emailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|solutionrelative:controllers\\emailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|c:\\users\\nj\\desktop\\quantum\\quantum\\services\\quantum.api\\emailservice\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|solutionrelative:emailservice\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|c:\\users\\nj\\desktop\\quantum\\quantum\\services\\quantum.api\\scheduler\\schedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|solutionrelative:scheduler\\schedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|c:\\users\\nj\\desktop\\quantum\\quantum\\services\\quantum.api\\controllers\\subscriptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|solutionrelative:controllers\\subscriptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|c:\\users\\nj\\desktop\\quantum\\quantum\\services\\quantum.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +38,46 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "EmailController.cs",
+              "DocumentMoniker": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\Controllers\\EmailController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmailController.cs",
+              "ToolTip": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\Controllers\\EmailController.cs",
+              "RelativeToolTip": "Controllers\\EmailController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T07:00:11.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\EmailService\\EmailService.cs",
+              "RelativeDocumentMoniker": "EmailService\\EmailService.cs",
+              "ToolTip": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\EmailService\\EmailService.cs",
+              "RelativeToolTip": "EmailService\\EmailService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA5wA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T06:57:32.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-01-22T06:56:46.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "SubscriptionController.cs",
               "DocumentMoniker": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\Controllers\\SubscriptionController.cs",
               "RelativeDocumentMoniker": "Controllers\\SubscriptionController.cs",
@@ -39,26 +90,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAAAHEAAAA2AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-01-22T06:30:24.339Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "SchedulerService.cs",
               "DocumentMoniker": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\Scheduler\\SchedulerService.cs",
               "RelativeDocumentMoniker": "Scheduler\\SchedulerService.cs",
               "ToolTip": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\Scheduler\\SchedulerService.cs",
               "RelativeToolTip": "Scheduler\\SchedulerService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-01-22T05:19:27.603Z",
               "EditorCaption": ""

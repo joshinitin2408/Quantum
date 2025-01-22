@@ -110,6 +110,22 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "EmailController",
+    "Method": "SendEmail",
+    "RelativePath": "api/Email/send",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "EmailRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "Quantum.API.Controllers.PDFGeneratorController",
     "Method": "ExportActivitiesToPdf",
     "RelativePath": "api/PDFGenerator/ExportActivitiesToPdf",
