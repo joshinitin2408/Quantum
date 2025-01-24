@@ -13,7 +13,7 @@ public class EmailService
         _configuration = configuration;
     }
 
-    public async Task SendEmailAsync(string to, string subject, string body)
+    public async Task SendEmailAsync(string to, string subject, string body, string cc = null)
     {
         var smtpSettings = _configuration.GetSection("SmtpSettings");
         string host = smtpSettings["Host"];
@@ -34,9 +34,20 @@ public class EmailService
                 Body = body,
                 IsBodyHtml = true
             };
+
             mailMessage.To.Add(to);
+
+            // Add CC recipients if provided
+            if (!string.IsNullOrEmpty(cc))
+            {
+                foreach (var ccAddress in cc.Split(new[] { ',' }, StringSplitOptions.RemoveEmptyEntries))
+                {
+                    mailMessage.CC.Add(ccAddress.Trim());
+                }
+            }
 
             await client.SendMailAsync(mailMessage);
         }
     }
+
 }
