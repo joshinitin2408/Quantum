@@ -75,12 +75,12 @@ builder.Services.AddAuthentication(options =>
 });
 
 // Add controllers with global authorization filter
-builder.Services.AddControllers();
-//builder.Services.AddControllers(options =>
-//{
-//    // Add a global authorization filter
-//    options.Filters.Add(new Microsoft.AspNetCore.Mvc.Authorization.AuthorizeFilter());
-//});
+//builder.Services.AddControllers();
+builder.Services.AddControllers(options =>
+{
+    // Add a global authorization filter
+    options.Filters.Add(new Microsoft.AspNetCore.Mvc.Authorization.AuthorizeFilter());
+});
 
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
@@ -91,8 +91,8 @@ builder.Services.AddSwaggerGen(options =>
         In = Microsoft.OpenApi.Models.ParameterLocation.Header,
         Description = "Please enter a valid token",
         Name = "Authorization",
-        Type = Microsoft.OpenApi.Models.SecuritySchemeType.ApiKey,
-        //Type = Microsoft.OpenApi.Models.SecuritySchemeType.Http,
+        //Type = Microsoft.OpenApi.Models.SecuritySchemeType.ApiKey,
+        Type = Microsoft.OpenApi.Models.SecuritySchemeType.Http,
         BearerFormat = "JWT",
         Scheme = "Bearer"
     });
