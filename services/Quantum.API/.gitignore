@@ -1,0 +1,103 @@
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Logs
+*.log
+
+# Compiled files
+*.dll
+*.exe
+*.so
+*.dylib
+*.class
+
+# Build directories
+/bin/
+/obj/
+/out/
+
+# Visual Studio Code
+.vscode/
+/*.code-workspace
+
+# Visual Studio
+.vs/
+/*.cache
+
+# Rider
+.idea/
+*.sln.iml
+
+# Packages
+*.nupkg
+*.snupkg
+*.nuspec
+/packages/
+
+# Generated files
+*.generated.cs
+*.g.cs
+*.g.i.cs
+*.designer.cs
+
+# NuGet
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Entity Framework Migrations
+Migrations/
+
+# Publish files
+*.pubxml
+*.publishproj
+
+# Configuration
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.json
+
+# Secrets
+secrets.json
+
+# Temp files
+*.tmp
+*.temp
+~$*
+
+# Coverage and reports
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+*.lcov
+coverage/
+
+# Resharper
+_ReSharper.Caches/
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# npm
+node_modules/
+package-lock.json
+yarn.lock
+
+# Misc
+*.bak
+*.swp
+*.orig
+*.rej
+*.class
