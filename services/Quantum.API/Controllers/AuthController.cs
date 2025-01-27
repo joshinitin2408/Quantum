@@ -36,7 +36,8 @@ namespace Quantum.API.Controllers
             if (user != null)
             {
                 var token = AuthHelper.GenerateToken(user.Id.ToString(), user.Username, _configuration);
-                return Ok(token); // Return JWT token here if implemented
+                return Ok(new { token = token });
+                // Return JWT token here if implemented
             }
             return Unauthorized(new { Message = "Invalid credentials." });
         }
