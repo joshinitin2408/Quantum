@@ -32,7 +32,6 @@ const Login: React.FC = () => {
       if (response?.data?.token) {
         localStorage.setItem('token', response.data.token);
         dispatch(setToken(response.data.token)); // Assuming 'token' exists in the response
-        // dispatch(setUser(response.data.user)); // Assuming 'user' exists in the response
         navigate('/home'); // Redirect to the home page
       } else {
         setError('Failed to login. Please try again.');
@@ -43,32 +42,36 @@ const Login: React.FC = () => {
   };
 
   return (
-    <div className="login-form">
-      <h2>Login</h2>
-      <form onSubmit={handleSubmit(onSubmit)}>
-        <div>
-          <label htmlFor="email">Email:</label>
-          <input
-            type="email"
-            id="email"
-            {...register('email', { required: 'Email is required' })}
-          />
-          {errors.email && <p style={{ color: 'red' }}>{errors.email.message}</p>}
-        </div>
-        <div>
-          <label htmlFor="password">Password:</label>
-          <input
-            type="password"
-            id="password"
-            {...register('password', { required: 'Password is required' })}
-          />
-          {errors.password && <p style={{ color: 'red' }}>{errors.password.message}</p>}
-        </div>
-        {error && <p style={{ color: 'red' }}>{error}</p>}
-        <button type="submit" disabled={isLoading || !isValid}>
-          {isLoading ? 'Logging in...' : 'Login'}
-        </button>
-      </form>
+    <div className="d-flex justify-content-center align-items-center min-vh-100">
+      <div className="card p-4" style={{ width: '100%', maxWidth: '400px' }}>
+        <h2 className="text-center mb-4">Login</h2>
+        <form onSubmit={handleSubmit(onSubmit)}>
+          <div className="mb-3">
+            <label htmlFor="email" className="form-label">Email:</label>
+            <input
+              type="email"
+              className="form-control"
+              id="email"
+              {...register('email', { required: 'Email is required' })}
+            />
+            {errors.email && <p className="text-danger">{errors.email.message}</p>}
+          </div>
+          <div className="mb-3">
+            <label htmlFor="password" className="form-label">Password:</label>
+            <input
+              type="password"
+              className="form-control"
+              id="password"
+              {...register('password', { required: 'Password is required' })}
+            />
+            {errors.password && <p className="text-danger">{errors.password.message}</p>}
+          </div>
+          {error && <p className="text-danger">{error}</p>}
+          <button type="submit" className="btn btn-primary w-100" disabled={isLoading || !isValid}>
+            {isLoading ? 'Logging in...' : 'Login'}
+          </button>
+        </form>
+      </div>
     </div>
   );
 };

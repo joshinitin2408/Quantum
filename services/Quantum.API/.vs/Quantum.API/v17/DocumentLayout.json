@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|c:\\users\\nj\\desktop\\quantum\\quantum\\services\\quantum.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|c:\\users\\nj\\desktop\\quantum\\quantum\\services\\quantum.api\\helper\\authhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|solutionrelative:helper\\authhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|c:\\users\\nj\\desktop\\quantum\\quantum\\services\\quantum.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|c:\\users\\nj\\desktop\\quantum\\quantum\\services\\quantum.api\\quantum.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|solutionrelative:quantum.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|c:\\users\\nj\\desktop\\quantum\\quantum\\services\\quantum.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{176844C1-94F1-40D7-82E5-496275DC46BD}|Quantum.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,12 +31,38 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "AuthHelper.cs",
+              "DocumentMoniker": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\Helper\\AuthHelper.cs",
+              "RelativeDocumentMoniker": "Helper\\AuthHelper.cs",
+              "ToolTip": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\Helper\\AuthHelper.cs",
+              "RelativeToolTip": "Helper\\AuthHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T16:35:12.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Quantum.API",
+              "DocumentMoniker": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\Quantum.API.csproj",
+              "RelativeDocumentMoniker": "Quantum.API.csproj",
+              "ToolTip": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\Quantum.API.csproj",
+              "RelativeToolTip": "Quantum.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-01-31T16:34:50.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
               "ToolTip": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\appsettings.json",
               "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAmwBsAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwBsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-01-27T13:48:22.477Z",
               "EditorCaption": ""
@@ -41,7 +75,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\NJ\\Desktop\\Quantum\\Quantum\\services\\Quantum.API\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAIQAAABAzMzMzMwhwGEAAAApAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-01-27T13:45:44.862Z",
               "EditorCaption": ""
