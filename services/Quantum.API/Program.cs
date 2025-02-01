@@ -7,6 +7,7 @@ using Quantum.API.Repository;
 using Quantum.API.Repository.I;
 using Quantum.API.Service;
 using Quantum.API.Service.I;
+using Stripe;
 using System.Text;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -30,7 +31,7 @@ builder.Services.AddScoped<IActivityService, ActivityService>();
 builder.Services.AddScoped<IActivityRepository, ActivityRepository>();
 builder.Services.AddScoped<IUserActivityService, UserActivityService>();
 builder.Services.AddScoped<IUserActivityRepository, UserActivityRepository>();
-builder.Services.AddScoped<ISubscriptionService, SubscriptionService>();
+builder.Services.AddScoped<ISubscriptionService, Quantum.API.Service.SubscriptionService>();
 builder.Services.AddScoped<ISubscriptionRepository, SubscriptionRepository>();
 
 builder.Services.AddSingleton<EmailService>();
@@ -74,13 +75,17 @@ builder.Services.AddAuthentication(options =>
     };
 });
 
+//stripe payments
+var stripeSettings = builder.Configuration.GetSection("Stripe");
+StripeConfiguration.ApiKey = stripeSettings["SecretKey"];
+
 // Add controllers with global authorization filter
-//builder.Services.AddControllers();
-builder.Services.AddControllers(options =>
-{
-    // Add a global authorization filter
-    options.Filters.Add(new Microsoft.AspNetCore.Mvc.Authorization.AuthorizeFilter());
-});
+builder.Services.AddControllers();
+//builder.Services.AddControllers(options =>
+//{
+//    // Add a global authorization filter
+//    options.Filters.Add(new Microsoft.AspNetCore.Mvc.Authorization.AuthorizeFilter());
+//});
 //builder.Services.AddCors(options =>
 //{
 //    options.AddPolicy("AllowSpecificOrigin", policy =>

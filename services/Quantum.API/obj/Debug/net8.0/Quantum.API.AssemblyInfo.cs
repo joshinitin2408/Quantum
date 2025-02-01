@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Quantum.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+20f0f4567546e4269bc7f8a1bbcde5b0e55aced2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4603d9aa80a9644010c8d9fddfc470c694684094")]
 [assembly: System.Reflection.AssemblyProductAttribute("Quantum.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Quantum.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -24,6 +24,14 @@ namespace Quantum.API.Controllers
             var users = await _userActivityService.GetAllUserActivity();
             return Ok(users);
         }
+        [HttpGet("GetAllUserActivityWithPagination")]
+        public async Task<ActionResult<PagedResult<UserActivityResponce>>> GetAllUserActivityWithPagination([FromQuery] PaginationParams queryParams)
+        {
+            var result = await _userActivityService.GetAllUserActivityWithPagination(
+                queryParams.Search, queryParams.SortColumn, queryParams.SortOrder, queryParams.PageNumber, queryParams.PageSize
+            );
+            return Ok(result);
+        }
 
         [HttpGet("GetAllUserActivityByUserId/{id}")]
         public async Task<ActionResult<IEnumerable<UserActivityResponce>>> GetAllUserActivityByUserId(int id)

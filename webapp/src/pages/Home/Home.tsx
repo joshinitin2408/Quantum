@@ -5,6 +5,7 @@ import { setToken, setUser } from '../../features/storeSlice/userSlice';
 import GridCreator from '../../components/GridCreator/GridCreator';
 import ButtonComponent from '../../components/Button/ButtonComponent';
 import FormCreator from '../../components/FormCreator/FormCreator';
+import MyForm from './Formik/MyForm';
 
 const Home: React.FC = () => {
   const dispatch = useDispatch();
@@ -23,11 +24,18 @@ const Home: React.FC = () => {
     dispatch(setUser(null));
     navigate('/login');
   };
-  const columns = ['Name', 'Age', 'Country', 'City'];
+  const columns = ['Name', 'Age', 'City'];
   const data = [
-    { Name: 'John Doe', Age: 30, Country: 'USA', City: "1" },
-    { Name: 'Jane Smith', Age: 25, Country: 'UK', City: "1" },
-    { Name: 'Sam Wilson', Age: 35, Country: 'Canada', City: "1" },
+    { Name: 'Alice', Age: 25, City: 'New York' },
+    { Name: 'Bob', Age: 30, City: 'Los Angeles' },
+    { Name: 'Charlie', Age: 35, City: 'Chicago' },
+    { Name: 'David', Age: 40, City: 'Houston' },
+    { Name: 'Eve', Age: 45, City: 'Phoenix' },
+    { Name: 'Frank', Age: 50, City: 'San Francisco' },
+    { Name: 'Grace', Age: 55, City: 'Seattle' },
+    { Name: 'Helen', Age: 60, City: 'Boston' },
+    { Name: 'Ivy', Age: 65, City: 'Denver' },
+    { Name: 'Jack', Age: 70, City: 'Dallas' },
   ];
 
   const handleSuccessClick = () => alert('Success Button Clicked!');
@@ -81,15 +89,18 @@ const Home: React.FC = () => {
       </div>
 
       <h1>Dynamic Table Creator</h1>
-      <GridCreator columns={columns} data={data} />
+      <GridCreator columns={columns} data={data} rowsPerPage={5} />
 
       <h1>Custom Button Component</h1>
       <ButtonComponent variant="success" text="Success" onClick={handleSuccessClick} />
       <ButtonComponent variant="danger" text="Danger" onClick={handleDangerClick} />
       <ButtonComponent variant="warning" text="Warning" onClick={handleWarningClick} />
 
-      <h1>Dynamic Form Creator</h1>
+      <h1>Dynamic Form Creator ReactHook</h1>
       <FormCreator fields={fields} onSubmit={onSubmit} />
+
+      <h1>Dynamic Form Creator Formik</h1>
+      <MyForm />
     </>
   );
 };

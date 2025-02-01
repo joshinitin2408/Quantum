@@ -136,6 +136,32 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "Quantum.API.Controllers.StripeController",
+    "Method": "CreatePaymentIntent",
+    "RelativePath": "api/Stripe/create-payment-intent",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Quantum.API.Models.Request.PaymentRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Quantum.API.Controllers.StripeController",
+    "Method": "StripeWebhook",
+    "RelativePath": "api/Stripe/webhook",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "Quantum.API.Controllers.SubscriptionController",
     "Method": "GetSubscriptionDetails",
     "RelativePath": "api/Subscription/GetSubscriptionDetails",
@@ -350,6 +376,52 @@
     "ReturnTypes": [
       {
         "Type": "System.Collections.Generic.IEnumerable\u00601[[Quantum.API.Models.Response.UserActivityResponce, Quantum.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Quantum.API.Controllers.UserActivityController",
+    "Method": "GetAllUserActivityWithPagination",
+    "RelativePath": "api/UserActivity/GetAllUserActivityWithPagination",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Search",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "SortColumn",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "SortOrder",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Quantum.API.Models.Response.PagedResult\u00601[[Quantum.API.Models.Response.UserActivityResponce, Quantum.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",

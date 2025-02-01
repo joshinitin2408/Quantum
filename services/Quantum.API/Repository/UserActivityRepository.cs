@@ -29,7 +29,41 @@ namespace Quantum.API.Repository
                 throw new Exception("Error fetching all activities.", ex);
             }
         }
+        public async Task<PagedResult<UserActivityResponce>> GetAllUserActivityWithPagination(string search, string sortColumn, string sortOrder, int pageNumber, int pageSize)
+        {
+            try
+            {
+                var totalRecordsParam = new SqlParameter
+                {
+                    ParameterName = "@TotalRecords",
+                    SqlDbType = System.Data.SqlDbType.Int,
+                    Direction = System.Data.ParameterDirection.Output
+                };
 
+                var userActivities = await _context.UserActivityResponce
+                    .FromSqlRaw("EXEC GetAllUserActivityWithPagination @Search, @SortColumn, @SortOrder, @PageNumber, @PageSize, @TotalRecords OUTPUT",
+                        new SqlParameter("@Search", string.IsNullOrEmpty(search) ? (object)DBNull.Value : search),
+                        new SqlParameter("@SortColumn", string.IsNullOrEmpty(sortColumn) ? "Username" : sortColumn),
+                        new SqlParameter("@SortOrder", string.IsNullOrEmpty(sortOrder) ? "ASC" : sortOrder),
+                        new SqlParameter("@PageNumber", pageNumber <= 0 ? 1 : pageNumber),
+                        new SqlParameter("@PageSize", pageSize <= 0 ? 10 : pageSize),
+                        totalRecordsParam)
+                    .AsNoTracking()
+                    .ToListAsync();
+
+                int totalRecords = (int)totalRecordsParam.Value;
+
+                return new PagedResult<UserActivityResponce>
+                {
+                    Data = userActivities,
+                    TotalCount = totalRecords
+                };
+            }
+            catch (Exception ex)
+            {
+                throw new Exception("Error fetching user activities.", ex);
+            }
+        }
         //public async Task<IReadOnlyList<UserActivityResponce>> GetAllUserActivityByUserId(int id)
         public async Task<IEnumerable<UserActivityResponce>> GetAllUserActivityByUserId(int id)
         {

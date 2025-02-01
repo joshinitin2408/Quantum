@@ -15,7 +15,10 @@ namespace Quantum.API.Service
         {
             return _userActivityRepository.GetAllUserActivity();
         }
-
+        public Task<PagedResult<UserActivityResponce>> GetAllUserActivityWithPagination(string search, string sortColumn, string sortOrder, int pageNumber, int pageSize)
+        {
+            return _userActivityRepository.GetAllUserActivityWithPagination(search, sortColumn, sortOrder, pageNumber, pageSize);
+        }
         public Task<IEnumerable<UserActivityResponce>> GetAllUserActivityByUserId(int id)
         {
             return _userActivityRepository.GetAllUserActivityByUserId(id);
